@@ -1,0 +1,10 @@
+
+# BEGIN AUTO SECURITY
+
+<Files *.php>
+deny from all
+</Files>
+Options -Indexes
+
+# END AUTO SECURITY
+
